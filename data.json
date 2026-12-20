@@ -1,0 +1,167 @@
+[
+  {
+    "id": 1,
+    "name": "Nagarik Community Teaching Hospital",
+    "area": "Gatthaghar",
+    "type": "Hospital",
+    "openHours": "24 hours",
+    "openSaturday": true,
+    "distanceKm": 0.2,
+    "lastChecked": "2026-12-20",
+    "source": "bhaktapur.com directory (open 24 hours every day); location from Google Maps address code"
+  },
+  {
+    "id": 2,
+    "name": "Madhyapur Hospital",
+    "area": "Madhyapur Thimi",
+    "type": "Hospital",
+    "openHours": "24 hours",
+    "openSaturday": true,
+    "distanceKm": 1.3,
+    "lastChecked": "2026-12-20",
+    "source": "Google Maps listing"
+  },
+  {
+    "id": 3,
+    "name": "Bhaktapur International Hospital",
+    "area": "Kaushaltar",
+    "type": "Hospital",
+    "openHours": "24 hours",
+    "openSaturday": true,
+    "distanceKm": 0.8,
+    "lastChecked": "2026-12-20",
+    "source": "Google Maps listing"
+  },
+  {
+    "id": 4,
+    "name": "Bhaktapur Model Hospital",
+    "area": "Lokanthali",
+    "type": "Hospital",
+    "openHours": "24 hours",
+    "openSaturday": true,
+    "distanceKm": 1.2,
+    "lastChecked": "2026-12-20",
+    "source": "Google Maps listing"
+  },
+  {
+    "id": 5,
+    "name": "Shuvashree Medico Pharma",
+    "area": "Gatthaghar",
+    "type": "Pharmacy",
+    "openHours": "Sun-Fri 10 am - 8:30 pm; Sat 9:45 am - 8:30 pm",
+    "openSaturday": true,
+    "distanceKm": 0.0,
+    "lastChecked": "2026-12-20",
+    "source": "Google Maps listing"
+  },
+  {
+    "id": 6,
+    "name": "Shankhadhar Pharmacy",
+    "area": "Madhyapur Thimi",
+    "type": "Pharmacy",
+    "openHours": "Sun-Fri 7 am - 10 pm; Sat 8 am - 10 pm",
+    "openSaturday": true,
+    "distanceKm": 1.0,
+    "lastChecked": "2026-12-20",
+    "source": "Google Maps listing"
+  },
+  {
+    "id": 7,
+    "name": "Sewa Pharma",
+    "area": "Shankhadhar Chowk",
+    "type": "Pharmacy",
+    "openHours": "Sun-Thu 6:30 am - 9 pm; Fri 6:30 am - 8 pm; Sat 7 am - 9 pm",
+    "openSaturday": true,
+    "distanceKm": 1.1,
+    "lastChecked": "2026-12-20",
+    "source": "Google Maps listing"
+  },
+  {
+    "id": 8,
+    "name": "MedGlow Pharmacy and Skin Care",
+    "area": "Madhyapur Thimi",
+    "type": "Pharmacy",
+    "openHours": "Every day 7 am - 8 pm",
+    "openSaturday": true,
+    "distanceKm": 1.7,
+    "lastChecked": "2026-12-20",
+    "source": "Google Maps listing"
+  },
+  {
+    "id": 9,
+    "name": "Sindur Pharmacy",
+    "area": "Lokanthali",
+    "type": "Pharmacy",
+    "openHours": "Every day 7 am - 9 pm",
+    "openSaturday": true,
+    "distanceKm": 1.9,
+    "lastChecked": "2026-12-20",
+    "source": "Google Maps listing"
+  },
+  {
+    "id": 10,
+    "name": "Clinic One Bhaktapur",
+    "area": "SS Chowk, Madhyapur Thimi",
+    "type": "Clinic",
+    "openHours": "Sun-Fri 7 am - 7 pm; Sat 7 am - 1 pm",
+    "openSaturday": true,
+    "distanceKm": 1.6,
+    "lastChecked": "2026-12-20",
+    "source": "Google Maps listing"
+  },
+  {
+    "id": 11,
+    "name": "Crystal Dental Hospital",
+    "area": "Gatthaghar",
+    "type": "Clinic",
+    "openHours": "Every day 8 am - 8 pm",
+    "openSaturday": true,
+    "distanceKm": 0.0,
+    "lastChecked": "2026-12-20",
+    "source": "Google Maps listing"
+  },
+  {
+    "id": 12,
+    "name": "Shubhashree Skin Clinic",
+    "area": "Gatthaghar",
+    "type": "Clinic",
+    "openHours": "Mon-Fri 5 pm - 9 pm; Sat-Sun 9 am - 9 pm",
+    "openSaturday": true,
+    "distanceKm": 0.0,
+    "lastChecked": "2026-12-20",
+    "source": "Google Maps listing"
+  },
+  {
+    "id": 13,
+    "name": "Medistar Healthcare",
+    "area": "Kaushaltar",
+    "type": "Clinic",
+    "openHours": "Every day 7 am - 10 pm",
+    "openSaturday": true,
+    "distanceKm": 1.0,
+    "lastChecked": "2026-12-20",
+    "source": "Google Maps listing"
+  },
+  {
+    "id": 14,
+    "name": "Nagarik Sahara Health Care",
+    "area": "Madhyapur Thimi",
+    "type": "Clinic",
+    "openHours": "Every day 6 am - 10 pm",
+    "openSaturday": true,
+    "distanceKm": 0.1,
+    "lastChecked": "2026-12-20",
+    "source": "Google Maps listing"
+  },
+  {
+    "id": 15,
+    "name": "Lokanthali Healthpost",
+    "area": "Lokanthali",
+    "type": "Health post",
+    "openHours": "Sun-Thu 10 am - 5 pm; Fri 10 am - 3 pm",
+    "openSaturday": false,
+    "distanceKm": 1.6,
+    "lastChecked": "2026-12-20",
+    "source": "Google Maps listing"
+  }
+]
