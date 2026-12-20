@@ -50,7 +50,7 @@
     "type": "Pharmacy",
     "openHours": "Sun-Fri 10 am - 8:30 pm; Sat 9:45 am - 8:30 pm",
     "openSaturday": true,
-    "distanceKm": 0.0,
+    "distanceKm": 0.2,
     "lastChecked": "2026-12-20",
     "source": "Google Maps listing"
   },
@@ -116,7 +116,7 @@
     "type": "Clinic",
     "openHours": "Every day 8 am - 8 pm",
     "openSaturday": true,
-    "distanceKm": 0.0,
+    "distanceKm": 0.5,
     "lastChecked": "2026-12-20",
     "source": "Google Maps listing"
   },
@@ -127,7 +127,7 @@
     "type": "Clinic",
     "openHours": "Mon-Fri 5 pm - 9 pm; Sat-Sun 9 am - 9 pm",
     "openSaturday": true,
-    "distanceKm": 0.0,
+    "distanceKm": 0.3,
     "lastChecked": "2026-12-20",
     "source": "Google Maps listing"
   },
