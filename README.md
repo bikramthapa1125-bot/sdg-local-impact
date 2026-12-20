@@ -1,2 +1,2 @@
 # sdg-local-impact
-This is 
+This is for Assignment 1
