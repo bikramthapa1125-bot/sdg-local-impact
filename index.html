@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Health Places Near Me | SDG 3 Local Impact Site</title>
+  <meta name="description" content="A local guide to pharmacies, clinics, health posts and hospitals, built for SDG 3: Good Health and Well-being.">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <p class="brand">SDG 3 &middot; Local Impact</p>
+      <nav aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#explore">Find a place</a></li>
+          <li><a href="#report">Report</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="container hero" aria-labelledby="page-title">
+      <h1 id="page-title">Health places near Gatthaghar, Bhaktapur</h1>
+      <p class="lead">Find out which pharmacies, clinics, health posts and hospitals are close to you, when they open, and whether they work on Saturday.</p>
+    </section>
+
+    <section id="about" class="container panel" aria-labelledby="about-title">
+      <h2 id="about-title">The goal and the local problem</h2>
+      <p><strong>SDG 3 (Good Health and Well-being)</strong> aims to ensure healthy lives and promote well-being for all at all ages by 2030.</p>
+      <p><span class="todo">[WRITE IN YOUR OWN WORDS: what is the local problem you noticed in your area, and who is affected by it?]</span></p>
+      <p><span class="todo">[WRITE IN YOUR OWN WORDS: why does it matter? Add ONE real figure and its source, for example from the Ministry of Health and Population, WHO or a national survey.]</span></p>
+      <p class="figure-source">Source: <span class="todo">[organisation, document, year]</span></p>
+    </section>
+
+    <section id="explore" class="container" aria-labelledby="explore-title">
+      <h2 id="explore-title">Find a place</h2>
+
+      <p id="sample-notice" class="notice" role="note" hidden>
+        The records below are SAMPLE data. Replace them with your own real records in data.json.
+      </p>
+
+      <div class="controls" role="search" aria-label="Search and filter places">
+        <div class="control">
+          <label for="search">Search by name, type, area or hours</label>
+          <input id="search" type="search" autocomplete="off" placeholder="e.g. pharmacy">
+        </div>
+        <div class="control">
+          <label for="category">Type of place</label>
+          <select id="category"></select>
+        </div>
+        <div class="control">
+          <label for="sort">Sort by distance</label>
+          <select id="sort">
+            <option value="default">Original order</option>
+            <option value="near">Nearest first</option>
+            <option value="far">Farthest first</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="summary" class="summary" aria-live="polite"></div>
+
+      <p id="message" class="message" role="status"></p>
+
+      <div id="cards" class="cards"></div>
+
+      <noscript><p class="message">This page needs JavaScript to show the list of places.</p></noscript>
+    </section>
+
+    <section id="report" class="container panel" aria-labelledby="report-title">
+      <h2 id="report-title">Report a new place or an update</h2>
+      <p>Know a place that is missing, or a place that changed its hours? Add it here. It is saved in this browser.</p>
+
+      <form id="report-form" novalidate>
+        <div class="form-grid">
+          <div class="field">
+            <label for="f-name">Place name</label>
+            <input id="f-name" name="name" type="text" required autocomplete="off" aria-describedby="err-name">
+            <span class="error" id="err-name"></span>
+          </div>
+
+          <div class="field">
+            <label for="f-area">Area or tole (for example Gatthaghar)</label>
+            <input id="f-area" name="area" type="text" required autocomplete="off" aria-describedby="err-area">
+            <span class="error" id="err-area"></span>
+          </div>
+
+          <div class="field">
+            <label for="f-type">Type of place</label>
+            <select id="f-type" name="type" required aria-describedby="err-type"></select>
+            <span class="error" id="err-type"></span>
+          </div>
+
+          <div class="field">
+            <label for="f-hours">Opening hours (for example 7 am - 8 pm)</label>
+            <input id="f-hours" name="openHours" type="text" required autocomplete="off" aria-describedby="err-hours">
+            <span class="error" id="err-hours"></span>
+          </div>
+
+          <div class="field">
+            <label for="f-distance">Distance from you in km</label>
+            <input id="f-distance" name="distanceKm" type="number" min="0" max="50" step="0.1" required aria-describedby="err-distance">
+            <span class="error" id="err-distance"></span>
+          </div>
+
+          <div class="field">
+            <label for="f-date">Date you checked</label>
+            <input id="f-date" name="lastChecked" type="date" required aria-describedby="err-date">
+            <span class="error" id="err-date"></span>
+          </div>
+        </div>
+
+        <div class="field field-check">
+          <input id="f-saturday" name="openSaturday" type="checkbox">
+          <label for="f-saturday">Open on Saturday</label>
+        </div>
+
+        <button type="submit" class="btn">Add this place</button>
+        <p id="form-status" class="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Built for Web Technology (BIT60124), Phoenix College of Management. Data collected by <span class="todo-footer">[YOUR NAME]</span>. See sources.md for where each record came from.</p>
+    </div>
+  </footer>
+</body>
+</html>
