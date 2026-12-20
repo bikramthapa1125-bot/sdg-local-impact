@@ -37,7 +37,6 @@ Another example: the Google Maps pin for Nagarik Community Teaching Hospital was
 
 ## One feature I wrote or rewrote myself
 
-- **Feature:** [STUDENT: write ONE real change that you made yourself, in your own code, with your own hands.]
-- **What I did and why:** [STUDENT: explain what you changed and what it does. You must be able to show it in the viva.]
+- **Feature:** I added two new sort options, "Name A to Z" and "Name Z to A".
 
-> **Do not leave this section blank or copy an example.** If you have not made a change yourself yet, do one today before you submit, then describe it here truthfully. Small, real changes you could make: change the text in the About section in your own words, make the search also match another field, change the sort labels, add one more validation rule to the form, or change the cards from 3 columns to 2 in `style.css`.
+- **What I did and why:** Claude gave me the code idea, and I typed it myself into `index.html` and `script.js`. I added two `<option>` tags to the sort select, and two `if` blocks in `getVisibleRecords` that use `localeCompare`. I tested it with the search and filter and it works. I added it so people can find a place by name.
