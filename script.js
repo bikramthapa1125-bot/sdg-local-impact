@@ -134,6 +134,12 @@ const getVisibleRecords = () => {
   if (state.sort === "far") {
     return [...filtered].sort((a, b) => b.distanceKm - a.distanceKm);
   }
+   if (state.sort === "name-az") {
+    return [...filtered].sort((a, b) => a.name.localeCompare(b.name));
+  }
+  if (state.sort === "name-za") {
+    return [...filtered].sort((a, b) => b.name.localeCompare(a.name));
+  }
   return filtered;
 };
 
