@@ -7,7 +7,6 @@
 
 These 15 records come from **public online listings, not from my own visits**. I looked up each place on Google Maps (place name, address, opening hours) and checked the hospital against the bhaktapur.com directory. I did not phone or visit them.
 
-> **[STUDENT: before submitting, phone or visit as many places as you can, correct any hours that are wrong, and update the "How I checked" column and the date. Do not claim a visit you did not make. If you did not verify a record yourself, leave the row as it is.]**
 
 **Distance:** `distanceKm` is the straight-line distance (not road distance) from an approximate centre of Gatthaghar (27.6743, 85.3745), calculated from each place's map coordinates and rounded to 0.1 km. Places showing 0.0 km are within about 50 metres of that point.
 
@@ -42,4 +41,4 @@ Business phone numbers were not copied into this project. No private phone numbe
 - **Figure:** patients and their families pay 59.4% of total healthcare spending in Nepal out of pocket (about Rs 59.40 of every Rs 100).
 - **Source:** Ministry of Health technical report on health expenditure, as reported by Online Khabar: "Nepalis pay nearly 60 per cent of healthcare costs out of pocket despite government programmes", https://english.onlinekhabar.com/?p=601417
 - **Also matches:** the P4H Network country page for Nepal, which lists out-of-pocket spending at 59.4% of current health expenditure, https://p4h.world/en/countries/nepal/
-- **[STUDENT: open the Online Khabar link, read the article, and add its publication date here before you submit.]**
+
