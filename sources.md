@@ -39,5 +39,7 @@ Business phone numbers were not copied into this project. No private phone numbe
 
 ## Figure used in the "About" section
 
-- **Figure:** [STUDENT: the number you quote on the page]
-- **Source:** [STUDENT: organisation, document title, year, link. Find it yourself, for example from the Ministry of Health and Population or WHO.]
+- **Figure:** patients and their families pay 59.4% of total healthcare spending in Nepal out of pocket (about Rs 59.40 of every Rs 100).
+- **Source:** Ministry of Health technical report on health expenditure, as reported by Online Khabar: "Nepalis pay nearly 60 per cent of healthcare costs out of pocket despite government programmes", https://english.onlinekhabar.com/?p=601417
+- **Also matches:** the P4H Network country page for Nepal, which lists out-of-pocket spending at 59.4% of current health expenditure, https://p4h.world/en/countries/nepal/
+- **[STUDENT: open the Online Khabar link, read the article, and add its publication date here before you submit.]**

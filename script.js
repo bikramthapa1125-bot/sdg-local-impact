@@ -26,6 +26,9 @@ const els = {
   summary: document.getElementById("summary"),
   message: document.getElementById("message"),
   cards: document.getElementById("cards"),
+  favCards: document.getElementById("fav-cards"),
+  favMessage: document.getElementById("fav-message"),
+  favTitle: document.getElementById("fav-title"),
   notice: document.getElementById("sample-notice"),
   form: document.getElementById("report-form"),
   formStatus: document.getElementById("form-status"),
@@ -162,10 +165,21 @@ const renderSummary = (visible) => {
 };
 
 // ---------- Rendering ----------
+// The Favourites section shows every saved place, whatever the search or filter is.
+const renderFavourites = () => {
+  const saved = state.records.filter((record) => favourites.has(String(record.id)));
+  els.favCards.innerHTML = saved.map(cardTemplate).join("");
+  els.favMessage.textContent =
+    saved.length === 0
+      ? "You have no favourites yet. Press the Favourite button on a place and it will appear here."
+      : `You have ${saved.length} favourite${saved.length === 1 ? "" : "s"}.`;
+};
+
 const render = () => {
   const visible = getVisibleRecords();
   els.cards.innerHTML = visible.map(cardTemplate).join("");
   renderSummary(visible);
+  renderFavourites();
 
   els.message.classList.remove("is-error");
   els.message.textContent =
@@ -176,6 +190,8 @@ const render = () => {
 
 const showLoadError = (error) => {
   els.cards.innerHTML = "";
+  els.favCards.innerHTML = "";
+  els.favMessage.textContent = "";
   els.summary.innerHTML = "";
   els.message.classList.add("is-error");
   els.message.textContent =
@@ -185,7 +201,7 @@ const showLoadError = (error) => {
 };
 
 // ---------- Favourites ----------
-const toggleFavourite = (id) => {
+const toggleFavourite = (id, container) => {
   if (favourites.has(id)) {
     favourites.delete(id);
   } else {
@@ -195,16 +211,21 @@ const toggleFavourite = (id) => {
   render();
 
   // render() rebuilds the cards, so give keyboard focus back to the same button.
-  const button = els.cards.querySelector(`[data-id="${id}"] [data-action="favourite"]`);
-  if (button) button.focus();
+  // If the card was removed from the Favourites section, focus that section's heading instead.
+  const button = container.querySelector(`[data-id="${id}"] [data-action="favourite"]`);
+  if (button) {
+    button.focus();
+  } else if (container === els.favCards) {
+    els.favTitle.focus();
+  }
 };
 
-// ONE listener on the container handles clicks for every card (event delegation).
+// ONE listener on each container handles clicks for every card inside it (event delegation).
 const handleCardClick = (event) => {
   const button = event.target.closest('[data-action="favourite"]');
   if (!button) return;
   const card = button.closest(".card");
-  toggleFavourite(card.dataset.id);
+  toggleFavourite(card.dataset.id, event.currentTarget);
 };
 
 // ---------- Form validation ----------
@@ -331,6 +352,7 @@ const bindEvents = () => {
   });
 
   els.cards.addEventListener("click", handleCardClick);
+  els.favCards.addEventListener("click", handleCardClick);
   els.form.addEventListener("submit", handleFormSubmit);
 };
 
